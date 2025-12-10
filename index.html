@@ -1,0 +1,35 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Prueba login</title>
+</head>
+<body>
+  <h1>Probar Login</h1>
+  <form action="api/login.php" method="POST">
+    <label>Usuario:
+      <input type="text" name="usuario" value="sebas">
+    </label>
+    <br>
+    <label>Contraseña:
+      <input type="password" name="password" value="1234">
+    </label>
+    <br>
+    <button type="submit">Enviar</button>
+  </form>
+
+  <h1>Probar Registro</h1>
+  <form action="api/registro.php" method="POST">
+    <label>Usuario:
+      <input type="text" name="usuario">
+    </label>
+    <br>
+    <label>Contraseña:
+      <input type="password" name="password">
+    </label>
+    <br>
+    <button type="submit">Registrar</button>
+  </form>
+</body>
+</html>
